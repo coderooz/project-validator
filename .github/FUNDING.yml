@@ -1,6 +1,7 @@
 # These are supported funding model platforms
 
 github: [coderooz]
+buy_me_a_coffee: coderooz
 patreon: # Replace with Patreon username
 open_collective: # Replace with Open Collective username
 ko_fi: coderooz
@@ -10,4 +11,4 @@ liberapay: # Replace with Liberapay
 issuehunt: # Replace with IssueHunt
 lfx_crowdfunding: # Replace with LFX
 polar: # Replace with Polar
-custom: ["https://coderooz.in/support"]
+custom: ["https://coderooz.in/support", "https://buymeacoffee.com/coderooz"]
